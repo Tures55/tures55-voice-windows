@@ -1,0 +1,241 @@
+{
+  "versione": "1",
+  "aggiornato": "2026-11-16",
+  "nota": "Elenco dei motori di Tures55 Voice (piano 8). Questo file viene dal deposito pubblico (https://raw.githubusercontent.com/Tures55/tures55-voice-windows/main/motori.json), o da TURES55_VOICE_MOTORI_URL per le prove, e da una copia dentro il pacchetto se manca la rete. Un motore nuovo arriva senza rifare il programma: basta aggiungere una voce qui. Ogni percorso dentro la cartella dei motori usa <M> come segnaposto; le chiavi di «impostazioni» vanno scritte in userData\\impostazioni.json sotto l'id del motore.",
+  "motori": [
+    {
+      "id": "drama3",
+      "nome": "Drama 3 (C++)",
+      "consigliato": true,
+      "tipo": "cpp",
+      "versione": "1",
+      "descrizione": {
+        "it": "Fish Audio Drama 3 col motore C++ audio.cpp e i file GGUF compressi: il più fedele alla punteggiatura, ascolta il primo blocco e quello subito prima.",
+        "en": "Fish Audio Drama 3 with the audio.cpp C++ engine and compressed GGUF files: the most faithful to punctuation, it listens to the first block and the one right before."
+      },
+      "licenza": {
+        "nome": "Fish Audio Community License v1.0 (pesi) + Apache-2.0 (audio.cpp)",
+        "url": "https://github.com/fishaudio/drama-3/blob/main/LICENSE",
+        "commerciale": true,
+        "limiti": true,
+        "testo_breve": {
+          "it": "Uso gratuito, anche commerciale, finché i ricavi tuoi e degli affiliati restano sotto 500.000 USD negli ultimi 12 mesi; oltre quel tetto va scritta business@fish.audio entro 30 giorni e poi serve una licenza scritta. Vietato offrire un «servizio ospitato» la cui finalità primaria è la voce (API, SDK o sito di sintesi, doppiaggio o clonazione) senza licenza commerciale, a qualunque livello di ricavi. Se distribuisci copie devi includere la licenza e il file NOTICE; se distribuisci un prodotto che le usa devi mostrare in modo visibile la scritta «Built with Fish Audio». Vietato usare i pesi o gli audio generati per addestrare o distillare modelli di voce, imitare voci di persone identificabili senza consenso o rimuovere i filigrana. audio.cpp è Apache-2.0 (nessuna garanzia, marchi non concessi).",
+          "en": "Free to use, including commercially, while you and your affiliates stay under US$500,000 in revenue over the last 12 months; above that you must write to business@fish.audio within 30 days and then get a written licence. Offering a hosted service whose primary purpose is voice (an API, SDK or site for synthesis, dubbing or cloning) is forbidden without a commercial licence at any revenue level. Copies must ship the licence and the NOTICE file; a product that uses the materials must visibly show \"Built with Fish Audio\". You may not use the weights or generated audio to train or distill voice models, imitate identifiable people without consent, or remove watermarks. audio.cpp is Apache-2.0 (no warranty, trademarks not granted)."
+        }
+      },
+      "dimensione_gb": 25.4,
+      "vram_gb": 9,
+      "requisiti": {
+        "it": "Scheda NVIDIA con almeno 7,5 GB liberi (misurati: 7,8 GB col Q3 con gli esperti in RAM, 9-11 GB dal disco). File da 17 a 25 GB sul disco.",
+        "en": "NVIDIA card with at least 7.5 GB free (measured: 7.8 GB with Q3 and experts pinned in RAM, 9-11 GB from disk). 17-25 GB of files on disk."
+      },
+      "programma": {
+        "nome": "audio.cpp v0.9.5, binari Windows CUDA 13.3",
+        "deposito": "https://github.com/0xShug0/audio.cpp",
+        "release": "v0.9.5",
+        "indirizzo": "https://github.com/0xShug0/audio.cpp/releases/tag/v0.9.5",
+        "exe": "audiocpp_server.exe",
+        "nota": "Nelle Releases non c'è un exe dedicato a Drama 3: l'exe è unico (audiocpp_server.exe) e il modello si sceglie nel file di configurazione con la famiglia «fish_drama3», cioè come fa già l'adattatore drama3.py. Il nome «audiocpp_server_drama3.exe» della copia di ComfyStudio è una rinomina locale.",
+        "pezzi": [
+          {
+            "nome": "audio-v0.9.5-bin-windows-x64-cuda13.3.zip",
+            "indirizzo": "https://github.com/0xShug0/audio.cpp/releases/download/v0.9.5/audio-v0.9.5-bin-windows-x64-cuda13.3.zip",
+            "revisione": "v0.9.5",
+            "sha256": "9d413d8565ad26e1ae33743e9c884e733f1684169be6f8934e1af9ee2e57a872",
+            "dimensione": 280869815,
+            "estrae": true,
+            "in": "<M>/programmi/drama3"
+          },
+          {
+            "nome": "audio-v0.9.5-cudart-windows-x64-cuda13.3.zip",
+            "indirizzo": "https://github.com/0xShug0/audio.cpp/releases/download/v0.9.5/audio-v0.9.5-cudart-windows-x64-cuda13.3.zip",
+            "revisione": "v0.9.5",
+            "sha256": "8614040110cc5852b1dd2192e80344295500f4fa7f3199a51c737c2c7549c3dc",
+            "dimensione": 575457454,
+            "estrae": true,
+            "in": "<M>/programmi/drama3"
+          },
+          {
+            "nome": "LICENSE_audiocpp.txt",
+            "indirizzo": "https://raw.githubusercontent.com/0xShug0/audio.cpp/v0.9.5/LICENSE",
+            "revisione": "v0.9.5",
+            "sha256": "8f0b762d062e1ec79a3e73189b29474051c0e957973f43146aefeb03f2e11581",
+            "dimensione": 10276,
+            "in": "<M>/programmi/drama3",
+            "nota": "Apache-2.0: la copia della licenza va ridistribuita accanto al programma."
+          },
+          {
+            "nome": "LICENSE_drama3.txt",
+            "indirizzo": "https://huggingface.co/Jmica/Drama-3-GGUF/resolve/060acc8e5d9e5d16baf647c775dfe1a1438f5f35/LICENSE",
+            "revisione": "060acc8e5d9e5d16baf647c775dfe1a1438f5f35",
+            "sha256": "733a32442087acbda12ecafe8e71eb8ee5890c89b50ce7ac4ea3777faa3c823e",
+            "dimensione": 19685,
+            "in": "<M>/modelli/drama3",
+            "nota": "Fish Audio Community License v1.0: se distribuisci copie dei pesi devi includere questo testo."
+          },
+          {
+            "nome": "NOTICE_drama3.txt",
+            "indirizzo": "https://huggingface.co/Jmica/Drama-3-GGUF/resolve/060acc8e5d9e5d16baf647c775dfe1a1438f5f35/NOTICE",
+            "revisione": "060acc8e5d9e5d16baf647c775dfe1a1438f5f35",
+            "sha256": "a2b38fd790844f4e56feb5b697c276b7aa04d1ee65631b7fe81511c67bc3ca50",
+            "dimensione": 1499,
+            "in": "<M>/modelli/drama3",
+            "nota": "Il file NOTICE che la licenza impone di ridistribuire (contiene la scritta «Built with Fish Audio»)."
+          }
+        ],
+        "servono_accanto": [
+          { "nome": "cublas64_13.dll", "dimensione": 51870320, "da": "audio-v0.9.5-cudart-windows-x64-cuda13.3.zip" },
+          { "nome": "cublasLt64_13.dll", "dimensione": 460301424, "da": "audio-v0.9.5-cudart-windows-x64-cuda13.3.zip" },
+          { "nome": "cudart64_13.dll", "dimensione": 551024, "da": "audio-v0.9.5-cudart-windows-x64-cuda13.3.zip" },
+          { "nome": "cufft64_12.dll", "dimensione": 256092784, "da": "audio-v0.9.5-cudart-windows-x64-cuda13.3.zip" },
+          { "nome": "ggml-cuda.dll", "dimensione": 258529792, "da": "audio-v0.9.5-bin-windows-x64-cuda13.3.zip" },
+          { "nome": "msvcp140.dll", "dimensione": 557728, "da": "audio-v0.9.5-bin-windows-x64-cuda13.3.zip (la Runtime C++ di Microsoft è già nell'archivio)" },
+          { "nome": "vcruntime140.dll", "dimensione": 124544, "da": "audio-v0.9.5-bin-windows-x64-cuda13.3.zip" },
+          { "nome": "vcruntime140_1.dll", "dimensione": 49792, "da": "audio-v0.9.5-bin-windows-x64-cuda13.3.zip" }
+        ],
+        "nota_programma": "Nelle Releases c'è un solo eseguibile, audiocpp_server.exe: il modello si sceglie nel file di configurazione con la famiglia «fish_drama3» (è così che lo lancia anche l'adattatore). Misurato il 12/11/2026 sulla 0.9.4: la parola fish_drama3 è nel binario e il server parte con una configurazione che dichiara quella famiglia. Il 16/11/2026 l'elenco è passato alla v0.9.5 (stesse DLL, cambia solo ggml-cuda.dll; impronte prese dalla pagina della release). Le DLL MSVC sono già nell'archivio «bin»; le CUDA nell'archivio «cudart»."
+      },
+      "modelli": {
+        "deposito": "Jmica/Drama-3-GGUF",
+        "indirizzo": "https://huggingface.co/Jmica/Drama-3-GGUF",
+        "revisione": "060acc8e5d9e5d16baf647c775dfe1a1438f5f35",
+        "checkpoint": "fishaudio/drama-3 rev. 78e5ab79e49aa9a25abe8799eff2c4d73a1c3216 (pesi V2 del 05/11/2026)",
+        "licenza_file": "https://huggingface.co/Jmica/Drama-3-GGUF/blob/060acc8e5d9e5d16baf647c775dfe1a1438f5f35/LICENSE",
+        "scelta": "quantizzazione",
+        "predefinita": "drama-3-backbone-8bit-experts-Q4_K_S.gguf",
+        "perche_predefinita": "Sul PC dell'autore ci sono più file (Q4, Q3, Q2 e un Q8 convertito a mano, più un Drama3-small): il piano dice di scegliere la Q4 se ce n'è più d'una. La Q4_K_S con esperti Q4 e resto a 8 bit è anche il pacchetto dichiarato «default» dalla documentazione di audio.cpp; l'adattatore oggi parte con la Q3_K_S perché cerca «Q3_K_S» nel nome, e la sua VRAM minima (7,5 GB) è stata misurata proprio col Q3.",
+        "quantizzazioni": [
+          {
+            "file": "drama-3-backbone-8bit-experts-Q4_K_S.gguf",
+            "nome": "Q4_K_S (esperti Q4, resto 8 bit) — consigliato",
+            "dimensione": 24603394560,
+            "vram_gb": 9,
+            "sha256": "4ffc1028e0133497a551c5661a6b709639c4ac0da38b8d421ee51f52ab4b0574",
+            "indirizzo": "https://huggingface.co/Jmica/Drama-3-GGUF/resolve/060acc8e5d9e5d16baf647c775dfe1a1438f5f35/drama-3-backbone-8bit-experts-Q4_K_S.gguf"
+          },
+          {
+            "file": "drama-3-backbone-8bit-experts-Q3_K_S.gguf",
+            "nome": "Q3_K_S — per i PC da 12 GB",
+            "dimensione": 20325204480,
+            "vram_gb": 8,
+            "sha256": "c3f86b7e831e05769f21561950d6604d48edda684aa123b7ca763314fc5a6223",
+            "indirizzo": "https://huggingface.co/Jmica/Drama-3-GGUF/resolve/060acc8e5d9e5d16baf647c775dfe1a1438f5f35/drama-3-backbone-8bit-experts-Q3_K_S.gguf"
+          },
+          {
+            "file": "drama-3-backbone-8bit-experts-Q2_K.gguf",
+            "nome": "Q2_K — il più leggero",
+            "dimensione": 17053647360,
+            "vram_gb": 7.5,
+            "sha256": "5cb86588eff6404f4482830cfd3d69713f27115c02530a29f772535262fb7826",
+            "indirizzo": "https://huggingface.co/Jmica/Drama-3-GGUF/resolve/060acc8e5d9e5d16baf647c775dfe1a1438f5f35/drama-3-backbone-8bit-experts-Q2_K.gguf"
+          }
+        ],
+        "in": "<M>/modelli/drama3"
+      },
+      "impostazioni": {
+        "programma": "<M>/programmi/drama3",
+        "modelli": [
+          "<M>/modelli/drama3"
+        ],
+        "porta": 8217
+      }
+    },
+    {
+      "id": "omnivoice",
+      "nome": "OmniVoice",
+      "consigliato": false,
+      "tipo": "python",
+      "versione": "1",
+      "descrizione": {
+        "it": "OmniVoice (k2-fsa) con la voce clonata, come «OmniVoice Longform TTS» di ComfyStudio. Gira nella sua cartella Python, in un processo suo.",
+        "en": "OmniVoice (k2-fsa) with voice cloning, like ComfyStudio's \"OmniVoice Longform TTS\". It runs in its own Python folder, in its own process."
+      },
+      "licenza": {
+        "nome": "Pesi CC-BY-NC (tokenizer audio con licenza Boson/Llama), codice Apache-2.0",
+        "url": "https://huggingface.co/k2-fsa/OmniVoice",
+        "commerciale": false,
+        "limiti": true,
+        "testo_breve": {
+          "it": "Il codice della libreria OmniVoice e il nodo ComfyUI sono Apache-2.0, ma i pesi di k2-fsa/OmniVoice sono CC-BY-NC (non commerciali, vincolati dai dati di addestramento, Emilia): la scheda del modello lo scrive a parole e non c'è un campo «license» nei metadati. Il tokenizer audio, identico in tutti e tre i depositi, ha la «Boson Higgs Audio 2 Community License» (di tipo Llama 3): ridistribuire il testo dell'accordo e del file NOTICE, mostrare in evidenza la scritta «Built with Higgs Materials licensed from Boson AI USA, Inc. … and Meta Llama 3 …», rispettare la politica d'uso di Llama, non usare gli audio generati per migliorare altri grandi modelli linguistici, e oltre 100.000 utenti attivi l'anno serve una licenza estesa di Boson. I depositi drbaph/OmniVoice-bf16 e ModelsLab/omnivoice-singing dichiarano «apache-2.0» pur avendo come base k2-fsa/OmniVoice: è una discordanza, per prudenza questo motore è segnato «non commerciale» e la casella di accettazione della licenza resta obbligatoria.",
+          "en": "The OmniVoice library and the ComfyUI node are Apache-2.0, but k2-fsa/OmniVoice weights are CC-BY-NC (non-commercial, constrained by the training data, Emilia): the model card says so in prose and there is no structured \"license\" field. The audio tokenizer, identical in all three repos, carries the \"Boson Higgs Audio 2 Community License\" (Llama-3 style): redistribute the agreement text and the NOTICE file, show prominently \"Built with Higgs Materials licensed from Boson AI USA, Inc. … and Meta Llama 3 …\", follow Llama's acceptable-use policy, do not use generated audio to improve other large language models, and above 100,000 monthly active users a Boson extended licence is required. drbaph/OmniVoice-bf16 and ModelsLab/omnivoice-singing claim \"apache-2.0\" while basing themselves on k2-fsa/OmniVoice: that is inconsistent, so this engine is marked non-commercial and the licence checkbox stays mandatory."
+        }
+      },
+      "dimensione_gb": 6.6,
+      "vram_gb": 5,
+      "requisiti": {
+        "it": "Scheda NVIDIA con almeno 3 GB liberi (il minimo dell'adattatore; i pesi bf16 sono 3,27 GB). Python 3.13 e ~3,3 GB di modelli sul disco, più l'ambiente con PyTorch.",
+        "en": "NVIDIA card with at least 3 GB free (the adapter's minimum; the bf16 weights are 3.27 GB). Python 3.13 and ~3.3 GB of models on disk, plus the environment with PyTorch."
+      },
+      "ambiente": {
+        "python": "3.13",
+        "torch": true,
+        "in": "<M>/ambienti/omnivoice",
+        "pip": [
+          "transformers==5.5.0",
+          "huggingface-hub==1.28.0",
+          "tokenizers==0.22.2",
+          "safetensors==0.8.0",
+          "accelerate==1.6.0",
+          "einops==0.8.2",
+          "numpy==2.2.6",
+          "scipy==1.17.1",
+          "soxr==1.1.0",
+          "soundfile==0.13.1",
+          "librosa==0.11.0",
+          "lazy_loader==0.5",
+          "pydub==0.25.1",
+          "sentencepiece==0.2.1",
+          "webdataset==1.0.2",
+          "tensorboardX==2.6.5",
+          "jieba==0.42.1"
+        ],
+        "no_deps": [
+          "omnivoice==0.2.1"
+        ],
+        "perche_no_deps": "«omnivoice» dichiara fra le dipendenze gradio (e torch, che qui viene dall'indice CUDA): senza dipendenze automatiche non si scarica un'interfaccia web che nel programma non serve, e torch non viene preso da PyPI in versione CPU. Il nodo di ComfyStudio fa nello stesso modo (install.py con --no-deps, «torch NEVER touched»).",
+        "pacchetti_non_messi": [
+          { "nome": "sageattention", "perche": "le sue wheel non hanno kernel CUDA per Python 3.13: i kernel si compilano a runtime e servono nvcc/Visual Studio. Senza, l'opzione «sage_attention» dell'adattatore degrada da sola all'attenzione di serie (già così su ComfyStudio)." },
+          { "nome": "wetextprocessing", "perche": "serve solo se si accende «Legge numeri e date per esteso» (normalize_text)." },
+          { "nome": "gradio", "perche": "interfaccia web della libreria: non usata qui, esclusa con --no-deps." }
+        ]
+      },
+      "nodo": {
+        "deposito": "https://github.com/Saganaki22/ComfyUI-OmniVoice-TTS",
+        "commit": "3fe8e42a6d4a03628471aa1ba8506657e2e96dea",
+        "indirizzo_zip": "https://github.com/Saganaki22/ComfyUI-OmniVoice-TTS/archive/3fe8e42a6d4a03628471aa1ba8506657e2e96dea.zip",
+        "sha256": "97934a8254910ae5ddcd0e823ea95baec82f9091e7e5eed4b6b2eeac104bbe44",
+        "dimensione": 1571961,
+        "in": "<M>/librerie/omnivoice",
+        "perche": "Dall'ambiente separato non si importa ComfyUI: del nodo serve solo il file nodes/sage_attention_patch.py, che l'adattatore legge com'è (solo torch + sageattention + transformers). La copia di ComfyStudio dell'autore non è uguale a questo commit (ha circa 2000 righe in più con le sue patch di margine e silenzio riservato, e file in italiano): qui si prende il codice ufficiale a commit fisso.",
+        "nota_zip": "La zip delle «archive» di GitHub non è garantita identica nel tempo (gli orari dentro la zip cambiano): il lock vero è il commit 3fe8e42a…, lo sha256 serve come controllo alla prima installazione."
+      },
+      "modelli": {
+        "deposito": "k2-fsa/OmniVoice",
+        "indirizzo": "https://huggingface.co/k2-fsa/OmniVoice",
+        "revisione": "c5fdb5ccb189668d56333f77ba2629f4cd7535f4",
+        "in": "<M>/modelli/omnivoice/OmniVoice",
+        "pezzi": [
+          { "nome": "model.safetensors", "dimensione": 2450344112, "sha256": "730839316de585f4c8298ec0e1712efc10fb19c6fa4e36eb741cb8d51ebcf6aa" },
+          { "nome": "audio_tokenizer/model.safetensors", "dimensione": 805665628, "sha256": "fe7c5e8785e0a05833e1bfc3e002ec7f55af21e306b2e7154a448c1f54ccfb0d" },
+          { "nome": "tokenizer.json", "dimensione": 11423986, "sha256": "408f669b7e2b045fdf54201d815bd364e6667dbd845115da81239c40bc6dcfd1" },
+          { "nome": "config.json", "dimensione": 2238, "sha256": "5e359117e13b420c5e0c925d4aba650d624767131f1d1746928f8b850d5dc372" },
+          { "nome": "audio_tokenizer/config.json", "dimensione": 2531, "sha256": "eefb20806f7104e77c9a5277c9df0f9bb8826b08eb1d4e8ab2b9829b6ef9fac1" },
+          { "nome": "chat_template.jinja", "dimensione": 4168, "sha256": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8" },
+          { "nome": "tokenizer_config.json", "dimensione": 533, "sha256": "49f78845596a82bf15c83673794bdf9f76f812b11f60ab6a2239d9be65b00676" },
+          { "nome": "audio_tokenizer/preprocessor_config.json", "dimensione": 206, "sha256": "ae61eea88558608ee2fa86d2aec9fce8d99a5ff75d09cb7651ccce21ae1d9084" },
+          { "nome": "audio_tokenizer/LICENSE", "dimensione": 9171, "sha256": "ac933dc084d119bd20401956b90d11ae87c248b2da62622cd580d82cdf2fa049" }
+        ],
+        "perche_sha256_locali": "Per i file LFS l'«oid» dell'API di Hugging Face è lo sha256 del file; per i file piccoli (non LFS) l'oid è lo sha1 del blob git, quindi gli sha256 qui sono misurati sui file della copia di ComfyStudio, che è alla stessa revisione c5fdb5cc… (prova: .cache\\huggingface\\trees\\c5fdb5cc….json). README.md, .gitattributes e i file di solo testo non sono elencati: non servono a OmniVoice.from_pretrained.",
+        "altri_depositi": [
+          { "id": "drbaph/OmniVoice-bf16", "revisione": "92454363683d07c4a93803d24b2c3a175af5770c", "dimensione": 2042311718, "perche": "più piccolo (1,90 GiB); dichiara apache-2.0 pur avendo k2-fsa/OmniVoice come base: discordante, noninstallato di serie." },
+          { "id": "ModelsLab/omnivoice-singing", "revisione": "2c17b791fd5c5a1bd638660ddff871310e4bb298", "dimensione": 3267466342, "perche": "variante per il canto, con «termini di licenza aggiuntivi» scritti nel nodo: non installata di serie." }
+        ]
+      },
+      "impostazioni": {
+        "ambiente": "<M>/ambienti/omnivoice/Scripts/python.exe",
+        "nodo": "<M>/librerie/omnivoice",
+        "modelli": "<M>/modelli/omnivoice"
+      }
+    }
+  ]
+}
