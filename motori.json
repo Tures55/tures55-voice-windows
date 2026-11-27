@@ -1,6 +1,6 @@
 {
   "versione": "1",
-  "aggiornato": "2026-11-16",
+  "aggiornato": "2026-11-26",
   "nota": "Elenco dei motori di Tures55 Voice (piano 8). Questo file viene dal deposito pubblico (https://raw.githubusercontent.com/Tures55/tures55-voice-windows/main/motori.json), o da TURES55_VOICE_MOTORI_URL per le prove, e da una copia dentro il pacchetto se manca la rete. Un motore nuovo arriva senza rifare il programma: basta aggiungere una voce qui. Ogni percorso dentro la cartella dei motori usa <M> come segnaposto; le chiavi di «impostazioni» vanno scritte in userData\\impostazioni.json sotto l'id del motore.",
   "motori": [
     {
@@ -168,7 +168,7 @@
       },
       "ambiente": {
         "python": "3.13",
-        "torch": true,
+        "torch": "torch==2.12.0 torchaudio==2.11.0",
         "in": "<M>/ambienti/omnivoice",
         "pip": [
           "transformers==5.5.0",
@@ -215,15 +215,15 @@
         "revisione": "c5fdb5ccb189668d56333f77ba2629f4cd7535f4",
         "in": "<M>/modelli/omnivoice/OmniVoice",
         "pezzi": [
-          { "nome": "model.safetensors", "dimensione": 2450344112, "sha256": "730839316de585f4c8298ec0e1712efc10fb19c6fa4e36eb741cb8d51ebcf6aa" },
-          { "nome": "audio_tokenizer/model.safetensors", "dimensione": 805665628, "sha256": "fe7c5e8785e0a05833e1bfc3e002ec7f55af21e306b2e7154a448c1f54ccfb0d" },
-          { "nome": "tokenizer.json", "dimensione": 11423986, "sha256": "408f669b7e2b045fdf54201d815bd364e6667dbd845115da81239c40bc6dcfd1" },
-          { "nome": "config.json", "dimensione": 2238, "sha256": "5e359117e13b420c5e0c925d4aba650d624767131f1d1746928f8b850d5dc372" },
-          { "nome": "audio_tokenizer/config.json", "dimensione": 2531, "sha256": "eefb20806f7104e77c9a5277c9df0f9bb8826b08eb1d4e8ab2b9829b6ef9fac1" },
-          { "nome": "chat_template.jinja", "dimensione": 4168, "sha256": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8" },
-          { "nome": "tokenizer_config.json", "dimensione": 533, "sha256": "49f78845596a82bf15c83673794bdf9f76f812b11f60ab6a2239d9be65b00676" },
-          { "nome": "audio_tokenizer/preprocessor_config.json", "dimensione": 206, "sha256": "ae61eea88558608ee2fa86d2aec9fce8d99a5ff75d09cb7651ccce21ae1d9084" },
-          { "nome": "audio_tokenizer/LICENSE", "dimensione": 9171, "sha256": "ac933dc084d119bd20401956b90d11ae87c248b2da62622cd580d82cdf2fa049" }
+          { "nome": "model.safetensors", "dimensione": 2450344112, "sha256": "730839316de585f4c8298ec0e1712efc10fb19c6fa4e36eb741cb8d51ebcf6aa", "indirizzo": "https://huggingface.co/k2-fsa/OmniVoice/resolve/c5fdb5ccb189668d56333f77ba2629f4cd7535f4/model.safetensors" },
+          { "nome": "audio_tokenizer/model.safetensors", "dimensione": 805665628, "sha256": "fe7c5e8785e0a05833e1bfc3e002ec7f55af21e306b2e7154a448c1f54ccfb0d", "indirizzo": "https://huggingface.co/k2-fsa/OmniVoice/resolve/c5fdb5ccb189668d56333f77ba2629f4cd7535f4/audio_tokenizer/model.safetensors" },
+          { "nome": "tokenizer.json", "dimensione": 11423986, "sha256": "408f669b7e2b045fdf54201d815bd364e6667dbd845115da81239c40bc6dcfd1", "indirizzo": "https://huggingface.co/k2-fsa/OmniVoice/resolve/c5fdb5ccb189668d56333f77ba2629f4cd7535f4/tokenizer.json" },
+          { "nome": "config.json", "dimensione": 2238, "sha256": "5e359117e13b420c5e0c925d4aba650d624767131f1d1746928f8b850d5dc372", "indirizzo": "https://huggingface.co/k2-fsa/OmniVoice/resolve/c5fdb5ccb189668d56333f77ba2629f4cd7535f4/config.json" },
+          { "nome": "audio_tokenizer/config.json", "dimensione": 2531, "sha256": "eefb20806f7104e77c9a5277c9df0f9bb8826b08eb1d4e8ab2b9829b6ef9fac1", "indirizzo": "https://huggingface.co/k2-fsa/OmniVoice/resolve/c5fdb5ccb189668d56333f77ba2629f4cd7535f4/audio_tokenizer/config.json" },
+          { "nome": "chat_template.jinja", "dimensione": 4168, "sha256": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8", "indirizzo": "https://huggingface.co/k2-fsa/OmniVoice/resolve/c5fdb5ccb189668d56333f77ba2629f4cd7535f4/chat_template.jinja" },
+          { "nome": "tokenizer_config.json", "dimensione": 533, "sha256": "49f78845596a82bf15c83673794bdf9f76f812b11f60ab6a2239d9be65b00676", "indirizzo": "https://huggingface.co/k2-fsa/OmniVoice/resolve/c5fdb5ccb189668d56333f77ba2629f4cd7535f4/tokenizer_config.json" },
+          { "nome": "audio_tokenizer/preprocessor_config.json", "dimensione": 206, "sha256": "ae61eea88558608ee2fa86d2aec9fce8d99a5ff75d09cb7651ccce21ae1d9084", "indirizzo": "https://huggingface.co/k2-fsa/OmniVoice/resolve/c5fdb5ccb189668d56333f77ba2629f4cd7535f4/audio_tokenizer/preprocessor_config.json" },
+          { "nome": "audio_tokenizer/LICENSE", "dimensione": 9171, "sha256": "ac933dc084d119bd20401956b90d11ae87c248b2da62622cd580d82cdf2fa049", "indirizzo": "https://huggingface.co/k2-fsa/OmniVoice/resolve/c5fdb5ccb189668d56333f77ba2629f4cd7535f4/audio_tokenizer/LICENSE" }
         ],
         "perche_sha256_locali": "Per i file LFS l'«oid» dell'API di Hugging Face è lo sha256 del file; per i file piccoli (non LFS) l'oid è lo sha1 del blob git, quindi gli sha256 qui sono misurati sui file della copia di ComfyStudio, che è alla stessa revisione c5fdb5cc… (prova: .cache\\huggingface\\trees\\c5fdb5cc….json). README.md, .gitattributes e i file di solo testo non sono elencati: non servono a OmniVoice.from_pretrained.",
         "altri_depositi": [
@@ -235,6 +235,332 @@
         "ambiente": "<M>/ambienti/omnivoice/Scripts/python.exe",
         "nodo": "<M>/librerie/omnivoice",
         "modelli": "<M>/modelli/omnivoice"
+      }
+    },
+    {
+      "id": "reverb",
+      "nome": "Reverb (Software Mansion)",
+      "consigliato": false,
+      "tipo": "python",
+      "versione": "1",
+      "descrizione": {
+        "it": "Reverb-TTS di Software Mansion (nato dai pesi di OmniVoice): voce clonata dalla voce di riferimento, molto leggero (circa 2 GB di scheda video) e veloce (un blocco in mezzo secondo). Gira nella sua cartella Python, in un processo suo.",
+        "en": "Reverb-TTS by Software Mansion (initialised from the OmniVoice weights): voice cloned from the reference voice, very light (about 2 GB of video memory) and fast (a block in half a second). It runs in its own Python folder, in its own process."
+      },
+      "licenza": {
+        "nome": "Pesi CC BY-NC 4.0 (codec audio con licenza Boson/Llama), codice Apache-2.0",
+        "url": "https://huggingface.co/software-mansion/Reverb-TTS",
+        "commerciale": false,
+        "limiti": true,
+        "testo_breve": {
+          "it": "La libreria reverb-tts è Apache-2.0, ma i pesi di software-mansion/Reverb-TTS sono CC BY-NC 4.0: solo uso non commerciale, citando l'autore (Software Mansion; i pesi partono da OmniVoice di k2-fsa). Il codec audio (eustlb/higgs-audio-v2-tokenizer) è lo stesso tokenizer di Higgs Audio 2 che c'è dentro OmniVoice, con la «Boson Higgs Audio 2 Community License» (di tipo Llama 3): ridistribuire il testo dell'accordo (LICENSE_codec.txt), mostrare la scritta «Built with Higgs Materials licensed from Boson AI USA, Inc. … and Meta Llama 3 …», rispettare la politica d'uso di Llama, non usare gli audio generati per migliorare altri grandi modelli linguistici; oltre 100.000 utenti attivi l'anno serve una licenza estesa di Boson.",
+          "en": "The reverb-tts library is Apache-2.0, but the software-mansion/Reverb-TTS weights are CC BY-NC 4.0: non-commercial use only, with attribution (Software Mansion; the weights start from k2-fsa's OmniVoice). The audio codec (eustlb/higgs-audio-v2-tokenizer) is the same Higgs Audio 2 tokenizer found inside OmniVoice, under the \"Boson Higgs Audio 2 Community License\" (Llama-3 style): redistribute the agreement text (LICENSE_codec.txt), show \"Built with Higgs Materials licensed from Boson AI USA, Inc. … and Meta Llama 3 …\", follow Llama's acceptable-use policy, do not use generated audio to improve other large language models; above 100,000 monthly active users a Boson extended licence is required."
+        }
+      },
+      "dimensione_gb": 4.3,
+      "vram_gb": 2,
+      "requisiti": {
+        "it": "Scheda NVIDIA con circa 2 GB liberi (misurati il 26/11/2026 coi pesi int8). 1,1 GB di modelli sul disco, più l'ambiente Python con PyTorch.",
+        "en": "NVIDIA card with about 2 GB free (measured on 26/11/2026 with the int8 weights). 1.1 GB of models on disk, plus the Python environment with PyTorch."
+      },
+      "ambiente": {
+        "python": "3.13",
+        "torch": "torch==2.12.0 torchaudio==2.11.0",
+        "in": "<M>/ambienti/reverb",
+        "pip": [
+          "transformers==5.24.1",
+          "tokenizers==0.23.3",
+          "safetensors==0.8.0",
+          "huggingface-hub==2.4.0",
+          "verbalis==0.1.1"
+        ],
+        "no_deps": [
+          "reverb-tts==1.0.1"
+        ],
+        "perche_no_deps": "reverb-tts chiede torch e torchaudio: senza dipendenze automatiche non li riprende da PyPI (versione per il solo processore); tutte le altre sue dipendenze sono nell'elenco «pip» o in requisiti\\base.txt (numpy, soundfile).",
+        "nota_versioni": "Provato dall'autore il 26/11/2026 con Python 3.12.8 e torch 2.11.0+cu128 (venv_reverb dell'Osservatorio); qui Python 3.13 e il PyTorch del primo avvio, con numpy e soundfile di requisiti\\base.txt. verbalis 0.1.1 ha la wheel abi3 per Windows (cp312+), quindi va anche col 3.13."
+      },
+      "modelli": {
+        "deposito": "software-mansion/Reverb-TTS",
+        "indirizzo": "https://huggingface.co/software-mansion/Reverb-TTS",
+        "revisione": "72be799c8fb6d56a206d260b425c48bf3bd5943d",
+        "in": "<M>/modelli/reverb/Reverb-TTS",
+        "variante": "int8",
+        "perche_variante": "La libreria parte di serie con int8 (0,3 GB) ed è quella provata. Le altre varianti (fp32, fp16, int4, int8a8) stanno nello stesso deposito in model/safetensors/<variante>/: l'adattatore le mostra da solo se qualcuno le aggiunge nella cartella.",
+        "pezzi": [
+          {
+            "nome": "model/safetensors/int8/model.safetensors",
+            "dimensione": 306580622,
+            "sha256": "5d57b29ecb504510eeda31c121ac6da2e3fb0bd162f222a58a5f825374edfcb5",
+            "indirizzo": "https://huggingface.co/software-mansion/Reverb-TTS/resolve/72be799c8fb6d56a206d260b425c48bf3bd5943d/model/safetensors/int8/model.safetensors"
+          },
+          {
+            "nome": "model/safetensors/int8/config.json",
+            "dimensione": 5638,
+            "sha256": "7a4abc54595563cbff6b6c009330fa301d18a28323b88b60d4be3c5828fff004",
+            "indirizzo": "https://huggingface.co/software-mansion/Reverb-TTS/resolve/72be799c8fb6d56a206d260b425c48bf3bd5943d/model/safetensors/int8/config.json"
+          },
+          {
+            "nome": "model/tokenizer.json",
+            "dimensione": 2170389,
+            "sha256": "11a8be5d2c46fe27ff15450e91c3cfdfc7b9949f2de8612ae2991d865c51b5fc",
+            "indirizzo": "https://huggingface.co/software-mansion/Reverb-TTS/resolve/72be799c8fb6d56a206d260b425c48bf3bd5943d/model/tokenizer.json"
+          },
+          {
+            "nome": "model/tokenizer_config.json",
+            "dimensione": 533,
+            "sha256": "49f78845596a82bf15c83673794bdf9f76f812b11f60ab6a2239d9be65b00676",
+            "indirizzo": "https://huggingface.co/software-mansion/Reverb-TTS/resolve/72be799c8fb6d56a206d260b425c48bf3bd5943d/model/tokenizer_config.json"
+          },
+          {
+            "nome": "model/chat_template.jinja",
+            "dimensione": 4168,
+            "sha256": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8",
+            "indirizzo": "https://huggingface.co/software-mansion/Reverb-TTS/resolve/72be799c8fb6d56a206d260b425c48bf3bd5943d/model/chat_template.jinja"
+          },
+          {
+            "nome": "model.safetensors",
+            "dimensione": 805665628,
+            "sha256": "fe7c5e8785e0a05833e1bfc3e002ec7f55af21e306b2e7154a448c1f54ccfb0d",
+            "indirizzo": "https://huggingface.co/eustlb/higgs-audio-v2-tokenizer/resolve/0e3a9177c2991016b8e5e17d23aa474ee665bef2/model.safetensors",
+            "in": "<M>/modelli/reverb/higgs-audio-v2-tokenizer",
+            "revisione": "0e3a9177c2991016b8e5e17d23aa474ee665bef2"
+          },
+          {
+            "nome": "config.json",
+            "dimensione": 2531,
+            "sha256": "eefb20806f7104e77c9a5277c9df0f9bb8826b08eb1d4e8ab2b9829b6ef9fac1",
+            "indirizzo": "https://huggingface.co/eustlb/higgs-audio-v2-tokenizer/resolve/0e3a9177c2991016b8e5e17d23aa474ee665bef2/config.json",
+            "in": "<M>/modelli/reverb/higgs-audio-v2-tokenizer",
+            "revisione": "0e3a9177c2991016b8e5e17d23aa474ee665bef2"
+          },
+          {
+            "nome": "LICENSE_codec.txt",
+            "dimensione": 9171,
+            "sha256": "ac933dc084d119bd20401956b90d11ae87c248b2da62622cd580d82cdf2fa049",
+            "indirizzo": "https://huggingface.co/k2-fsa/OmniVoice/resolve/c5fdb5ccb189668d56333f77ba2629f4cd7535f4/audio_tokenizer/LICENSE",
+            "in": "<M>/modelli/reverb/higgs-audio-v2-tokenizer",
+            "revisione": "c5fdb5ccb189668d56333f77ba2629f4cd7535f4",
+            "nota": "Il deposito eustlb non ha il testo della licenza: è lo stesso tokenizer (stesso sha256 del model.safetensors) che k2-fsa/OmniVoice ridistribuisce col suo LICENSE (Boson Higgs Audio 2 Community License)."
+          }
+        ],
+        "codec": {
+          "deposito": "eustlb/higgs-audio-v2-tokenizer",
+          "revisione": "0e3a9177c2991016b8e5e17d23aa474ee665bef2",
+          "in": "<M>/modelli/reverb/higgs-audio-v2-tokenizer",
+          "nota": "Bastano config.json e model.safetensors: è quello che c'è nella copia provata dall'autore (cache di Hugging Face del 26/11/2026)."
+        },
+        "perche_sha256": "Per i file LFS lo sha256 è l'«oid» dell'API di Hugging Face; per i file piccoli è misurato sulla copia provata dall'autore, alle stesse revisioni (cache di Hugging Face in Osservatorio motori audio\\prove_2026-11-26). Il ramo main di Reverb-TTS oggi è più avanti (d0dd065f…): qui resta la revisione provata."
+      },
+      "impostazioni": {
+        "ambiente": "<M>/ambienti/reverb/Scripts/python.exe",
+        "modello": "<M>/modelli/reverb/Reverb-TTS",
+        "codec": "<M>/modelli/reverb/higgs-audio-v2-tokenizer"
+      }
+    },
+    {
+      "id": "zonos3",
+      "nome": "ZONOS3-Mini (C++)",
+      "consigliato": false,
+      "tipo": "cpp",
+      "versione": "1",
+      "descrizione": {
+        "it": "ZONOS3-Mini (Zyphra) col motore C++ audio.cpp: clonazione dal solo suono della voce di riferimento (niente trascrizione), il più leggero (1,5 GB di scheda video) e veloce. Ha anche due voci italiane pronte (Ginevra e Lorenzo). Numeri e sigle vanno scritti in lettere.",
+        "en": "ZONOS3-Mini (Zyphra) with the audio.cpp C++ engine: cloning from the sound of the reference voice alone (no transcript), the lightest (1.5 GB of video memory) and fast. It also has two ready Italian voices (Ginevra and Lorenzo). Numbers and acronyms must be written out in words."
+      },
+      "licenza": {
+        "nome": "Apache-2.0 (pesi) + MIT (codice ZONOS3) + Apache-2.0 (audio.cpp)",
+        "url": "https://huggingface.co/Zyphra/ZONOS3-Mini",
+        "commerciale": true,
+        "limiti": false,
+        "testo_breve": {
+          "it": "I pesi di Zyphra/ZONOS3-Mini sono Apache-2.0: uso libero, anche commerciale, conservando gli avvisi di licenza; nessuna garanzia e marchi non concessi. Il codice di ZONOS3 è MIT (Zyphra, copia in LICENSE_zonos3.txt), audio.cpp è Apache-2.0 (copia in LICENSE_audiocpp.txt). Usa le voci clonate solo con il consenso di chi parla.",
+          "en": "The Zyphra/ZONOS3-Mini weights are Apache-2.0: free use, including commercial, keeping the licence notices; no warranty and no trademark rights. The ZONOS3 code is MIT (Zyphra, copy in LICENSE_zonos3.txt), audio.cpp is Apache-2.0 (copy in LICENSE_audiocpp.txt). Use cloned voices only with the speaker's consent."
+        }
+      },
+      "dimensione_gb": 2.0,
+      "vram_gb": 1.5,
+      "requisiti": {
+        "it": "Scheda NVIDIA con circa 1,5 GB liberi (misurati il 26/11/2026). 1,2 GB di modelli e circa 1,5 GB di programma (audio.cpp con le DLL CUDA) sul disco.",
+        "en": "NVIDIA card with about 1.5 GB free (measured on 26/11/2026). 1.2 GB of models and about 1.5 GB of program (audio.cpp with the CUDA DLLs) on disk."
+      },
+      "programma": {
+        "nome": "audio.cpp v0.9.5, binari Windows CUDA 13.3",
+        "deposito": "https://github.com/0xShug0/audio.cpp",
+        "release": "v0.9.5",
+        "indirizzo": "https://github.com/0xShug0/audio.cpp/releases/tag/v0.9.5",
+        "exe": "audiocpp_server.exe",
+        "pezzi": [
+          {
+            "nome": "audio-v0.9.5-bin-windows-x64-cuda13.3.zip",
+            "indirizzo": "https://github.com/0xShug0/audio.cpp/releases/download/v0.9.5/audio-v0.9.5-bin-windows-x64-cuda13.3.zip",
+            "revisione": "v0.9.5",
+            "sha256": "9d413d8565ad26e1ae33743e9c884e733f1684169be6f8934e1af9ee2e57a872",
+            "dimensione": 280869815,
+            "estrae": true,
+            "in": "<M>/programmi/zonos3"
+          },
+          {
+            "nome": "audio-v0.9.5-cudart-windows-x64-cuda13.3.zip",
+            "indirizzo": "https://github.com/0xShug0/audio.cpp/releases/download/v0.9.5/audio-v0.9.5-cudart-windows-x64-cuda13.3.zip",
+            "revisione": "v0.9.5",
+            "sha256": "8614040110cc5852b1dd2192e80344295500f4fa7f3199a51c737c2c7549c3dc",
+            "dimensione": 575457454,
+            "estrae": true,
+            "in": "<M>/programmi/zonos3"
+          },
+          {
+            "nome": "LICENSE_audiocpp.txt",
+            "indirizzo": "https://raw.githubusercontent.com/0xShug0/audio.cpp/v0.9.5/LICENSE",
+            "revisione": "v0.9.5",
+            "sha256": "8f0b762d062e1ec79a3e73189b29474051c0e957973f43146aefeb03f2e11581",
+            "dimensione": 10276,
+            "in": "<M>/programmi/zonos3",
+            "nota": "Apache-2.0: la copia della licenza va ridistribuita accanto al programma."
+          },
+          {
+            "nome": "zonos3.json",
+            "indirizzo": "https://raw.githubusercontent.com/0xShug0/audio.cpp/v0.9.5/model_specs/zonos3.json",
+            "revisione": "v0.9.5",
+            "sha256": "4b330dc68630af5d6ae963435323b9b179f9631f6185956fe2aed69ee4344fb2",
+            "dimensione": 9261,
+            "in": "<M>/programmi/zonos3/model_specs",
+            "nota": "La specifica della famiglia zonos3 per audiocpp_server.exe (dai sorgenti della v0.9.5): l'impostazione «model_specs» punta qui, così non dipende da cosa c'è negli archivi."
+          }
+        ],
+        "servono_accanto": [
+          {
+            "nome": "cublas64_13.dll",
+            "dimensione": 51870320,
+            "da": "audio-v0.9.5-cudart-windows-x64-cuda13.3.zip"
+          },
+          {
+            "nome": "cublasLt64_13.dll",
+            "dimensione": 460301424,
+            "da": "audio-v0.9.5-cudart-windows-x64-cuda13.3.zip"
+          },
+          {
+            "nome": "cudart64_13.dll",
+            "dimensione": 551024,
+            "da": "audio-v0.9.5-cudart-windows-x64-cuda13.3.zip"
+          },
+          {
+            "nome": "cufft64_12.dll",
+            "dimensione": 256092784,
+            "da": "audio-v0.9.5-cudart-windows-x64-cuda13.3.zip"
+          },
+          {
+            "nome": "ggml-cuda.dll",
+            "dimensione": 258529792,
+            "da": "audio-v0.9.5-bin-windows-x64-cuda13.3.zip"
+          },
+          {
+            "nome": "msvcp140.dll",
+            "dimensione": 557728,
+            "da": "audio-v0.9.5-bin-windows-x64-cuda13.3.zip (la Runtime C++ di Microsoft è già nell'archivio)"
+          },
+          {
+            "nome": "vcruntime140.dll",
+            "dimensione": 124544,
+            "da": "audio-v0.9.5-bin-windows-x64-cuda13.3.zip"
+          },
+          {
+            "nome": "vcruntime140_1.dll",
+            "dimensione": 49792,
+            "da": "audio-v0.9.5-bin-windows-x64-cuda13.3.zip"
+          }
+        ],
+        "perche_cartella_sua": "Gli stessi archivi di Drama 3, ma in <M>/programmi/zonos3: gli archivi vengono cancellati dopo averli scompattati, quindi condividere la cartella di Drama 3 non risparmierebbe lo scaricamento, e scompattare di nuovo sopra un audiocpp_server.exe acceso (Drama 3 in uso) non riuscirebbe. Così ogni motore si installa e si toglie da solo."
+      },
+      "modelli": {
+        "deposito": "Zyphra/ZONOS3-Mini",
+        "indirizzo": "https://huggingface.co/Zyphra/ZONOS3-Mini",
+        "revisione": "2921b8821772b0bd10a04456863d21abf9d2f283",
+        "in": "<M>/modelli/zonos3",
+        "pezzi": [
+          {
+            "nome": "backbone-ptq.gguf",
+            "dimensione": 663150624,
+            "sha256": "66fceb6d73a8c30bde80249e4112bb308380ab7f3384fa11c8e4048115e4ceec",
+            "indirizzo": "https://huggingface.co/Zyphra/ZONOS3-Mini/resolve/2921b8821772b0bd10a04456863d21abf9d2f283/gguf/backbone-ptq.gguf"
+          },
+          {
+            "nome": "zac-keep2.gguf",
+            "dimensione": 452325440,
+            "sha256": "834e5b70b88294afc3c702a478487e0664dcc6b574c16fc6167d72444aabeafd",
+            "indirizzo": "https://huggingface.co/Zyphra/ZONOS3-Mini/resolve/2921b8821772b0bd10a04456863d21abf9d2f283/gguf/zac-keep2.gguf"
+          },
+          {
+            "nome": "spk-encoder.gguf",
+            "dimensione": 45385728,
+            "sha256": "9539f340b70be246005403b9c254732e180e85e0b3c57fb1973f0d6bc6c59bdc",
+            "indirizzo": "https://huggingface.co/Zyphra/ZONOS3-Mini/resolve/2921b8821772b0bd10a04456863d21abf9d2f283/gguf/spk-encoder.gguf"
+          },
+          {
+            "nome": "steer.gguf",
+            "dimensione": 204960,
+            "sha256": "6e8e3f86e89a09801ce083b9286f43263ec696acfaff72e25aca537aa9efa90c",
+            "indirizzo": "https://huggingface.co/Zyphra/ZONOS3-Mini/resolve/2921b8821772b0bd10a04456863d21abf9d2f283/gguf/steer.gguf"
+          },
+          {
+            "nome": "voices/README.md",
+            "dimensione": 2446,
+            "sha256": "f2b98215ff373d71d6bac9928d78ad89e74ca4bcf0d9c036e00eafaad13c7992",
+            "indirizzo": "https://huggingface.co/Zyphra/ZONOS3-Mini/resolve/2921b8821772b0bd10a04456863d21abf9d2f283/gguf/voices/README.md"
+          },
+          {
+            "nome": "voices/Italian/Ginevra_it_F_1.embedding.npy",
+            "dimensione": 896,
+            "sha256": "950ecf44f57fd053effd83c65f7f35059df0dcd1bb99dbc197b6649507171621",
+            "indirizzo": "https://huggingface.co/Zyphra/ZONOS3-Mini/resolve/2921b8821772b0bd10a04456863d21abf9d2f283/gguf/voices/Italian/Ginevra_it_F_1.embedding.npy"
+          },
+          {
+            "nome": "voices/Italian/Ginevra_it_F_1.codes.npy",
+            "dimensione": 6808,
+            "sha256": "91e5f1a6ccc71d55840e4277a4f00c900e01e446e956949a5651c2e5657f2d4f",
+            "indirizzo": "https://huggingface.co/Zyphra/ZONOS3-Mini/resolve/2921b8821772b0bd10a04456863d21abf9d2f283/gguf/voices/Italian/Ginevra_it_F_1.codes.npy"
+          },
+          {
+            "nome": "voices/Italian/Ginevra_it_F_1.mp3",
+            "dimensione": 179347,
+            "sha256": "8dc9a8ebaa97b6c9a32aab707f1384a37d275e9a001029fedbfe7897a92514d9",
+            "indirizzo": "https://huggingface.co/Zyphra/ZONOS3-Mini/resolve/2921b8821772b0bd10a04456863d21abf9d2f283/gguf/voices/Italian/Ginevra_it_F_1.mp3"
+          },
+          {
+            "nome": "voices/Italian/Lorenzo_it_M_1.embedding.npy",
+            "dimensione": 896,
+            "sha256": "a355bb33b907130985b74eae3fa05e4aa19d7fe7233f26c0416afad0726c2367",
+            "indirizzo": "https://huggingface.co/Zyphra/ZONOS3-Mini/resolve/2921b8821772b0bd10a04456863d21abf9d2f283/gguf/voices/Italian/Lorenzo_it_M_1.embedding.npy"
+          },
+          {
+            "nome": "voices/Italian/Lorenzo_it_M_1.codes.npy",
+            "dimensione": 7488,
+            "sha256": "e25cc35719d796ba7ace4a0ec563d159cfe31e978f78098b126b2a8c7f3fbc02",
+            "indirizzo": "https://huggingface.co/Zyphra/ZONOS3-Mini/resolve/2921b8821772b0bd10a04456863d21abf9d2f283/gguf/voices/Italian/Lorenzo_it_M_1.codes.npy"
+          },
+          {
+            "nome": "voices/Italian/Lorenzo_it_M_1.mp3",
+            "dimensione": 196483,
+            "sha256": "be0f69f123a15d1c7c1100abf94c6f1c649034f16239f2926a87f20550d2ebcb",
+            "indirizzo": "https://huggingface.co/Zyphra/ZONOS3-Mini/resolve/2921b8821772b0bd10a04456863d21abf9d2f283/gguf/voices/Italian/Lorenzo_it_M_1.mp3"
+          },
+          {
+            "nome": "LICENSE_zonos3.txt",
+            "dimensione": 1069,
+            "sha256": "98216c34413fa17aeaaba8aeec41d157609b6b8f6c07cf6250239128cf616bb5",
+            "indirizzo": "https://raw.githubusercontent.com/Zyphra/ZONOS3-Mini/3a294675a06dd496242e8dbdf2232116a874f67a/LICENSE",
+            "revisione": "3a294675a06dd496242e8dbdf2232116a874f67a",
+            "nota": "Licenza MIT del codice ZONOS3 (il deposito dei pesi dichiara apache-2.0 nella scheda, senza file a parte)."
+          }
+        ],
+        "non_messi": "zac-encoder.gguf e ssl-teacher.gguf (5,6 GB, servono solo a speaker_mode «reference», che l'adattatore non usa), zac.gguf, backbone-ptq-edit.gguf ed edit/accents.gguf (modifica del parlato), le voci pronte delle altre lingue (gguf/voices/<Lingua>/: basta aggiungerle nella cartella voices e l'adattatore le mostra).",
+        "perche_sha256": "Tutti dall'«oid» LFS dell'API di Hugging Face alla revisione 2921b882…, tranne voices/README.md (non LFS) misurato sul file scaricato; tutti uguali a quelli della copia provata dall'autore (I:\\ComfyLab\\zonos3\\modelli, 12/11/2026)."
+      },
+      "impostazioni": {
+        "programma": "<M>/programmi/zonos3",
+        "model_specs": "<M>/programmi/zonos3/model_specs",
+        "modelli": "<M>/modelli/zonos3",
+        "porta": 8218
       }
     }
   ]
