@@ -14,19 +14,21 @@ Basta un clic sulla stella ⭐ in alto a destra di questa pagina: aiuta altre pe
 
 ## ⬇️ Scarica / Download
 
-> **Prima versione in preparazione.** Il link per scaricare funzionerà appena esce la prima versione. / **First version in preparation.** The download link will work as soon as the first version is out.
-
 ### **[⬇️ Scarica Tures55 Voice per Windows / Download for Windows](https://github.com/Tures55/tures55-voice-windows/releases/latest/download/Tures55-Voice-Setup.exe)**
 
 Il clic scarica subito `Tures55-Voice-Setup.exe`, sempre l'ultima versione: aprilo e segui i passi. Il programma installato poi si aggiorna da solo.
 One click downloads `Tures55-Voice-Setup.exe`, always the latest version: open it and follow the steps. The installed program then updates itself.
 
+### **[🍎 Scarica Tures55 Voice per Mac / Download for Mac](https://github.com/Tures55/tures55-voice-windows/releases/latest/download/Tures55-Voice-Mac.dmg)**
+
+Solo Mac con chip Apple (M1, M2, M3, M4). Apri il `.dmg` e trascina Tures55 Voice in Applicazioni. Il programma non ha la firma a pagamento di Apple: **la prima volta** fai clic col tasto destro su Tures55 Voice → **Apri** → **Apri**. Sul Mac per ora ci sono i motori Reverb e OmniVoice, sulla scheda video del chip; l'aggiornamento non è automatico: il programma avvisa e apre la pagina della nuova versione.
+Apple chip Macs only (M1, M2, M3, M4). Open the `.dmg` and drag Tures55 Voice to Applications. The program is not signed with a paid Apple certificate: **the first time** right-click Tures55 Voice → **Open** → **Open**. On the Mac the Reverb and OmniVoice engines are available for now, on the chip's graphics; updates are not automatic: the program tells you and opens the new version's page.
+
 <sub>Tutte le versioni / All versions: [Releases](https://github.com/Tures55/tures55-voice-windows/releases) · Novità in arrivo / Coming next: [NOVITA_IN_ARRIVO.md](NOVITA_IN_ARRIVO.md)</sub>
 
 ### Cosa serve / What you need
 
-- Windows 10 o Windows 11. / Windows 10 or Windows 11.
-- Una scheda video NVIDIA. / An NVIDIA graphics card.
+- Windows 10 o Windows 11 con una scheda video NVIDIA, oppure un Mac con chip Apple (M1 o più nuovo) con almeno 8 GB di memoria. / Windows 10 or 11 with an NVIDIA graphics card, or an Apple chip Mac (M1 or newer) with at least 8 GB of memory.
 - Lo spazio su disco per i motori di sintesi vocale (occupano parecchi gigabyte). / Disk space for the speech engines (several gigabytes).
 - Una connessione a internet al primo avvio: il programma scarica da solo Python e i motori che scegli, nella cartella che scegli tu (anche su un altro disco). / An internet connection on first start: the program downloads Python and the engines you choose by itself, into the folder you choose (even on another drive).
 
@@ -41,6 +43,7 @@ Tures55 Voice scarica e accende da solo i motori di sintesi vocale che scegli e 
 - **Audio generati**: forma d'onda vera, ascolto da un punto, ritagli, voce e strumentale separati, esportazione in FLAC, WAV e MP3.
 - **Velocità e formanti** sulla voce di riferimento e sulla voce generata, con anteprima e preset.
 - Il programma **non parte con Windows** e alla chiusura libera la scheda video.
+- Anche **per Mac** con chip Apple (M1-M4), con i motori Reverb e OmniVoice.
 - Interfaccia in italiano e inglese; menu Aiuto con «Segnala un problema» e gli aggiornamenti.
 
 ### Licenza
@@ -59,6 +62,7 @@ Tures55 Voice downloads and starts the text-to-speech engines you choose and let
 - **Generated audio**: real waveform, listen from any point, trimming, voice and instrumental separated, export to FLAC, WAV and MP3.
 - **Speed and formants** on the reference voice and on the generated voice, with preview and presets.
 - The program **does not start with Windows** and frees the graphics card when it closes.
+- Also **for Mac** with Apple chip (M1-M4), with the Reverb and OmniVoice engines.
 - Italian and English interface; Help menu with "Report a problem" and the updates.
 
 ### License
