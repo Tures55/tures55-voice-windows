@@ -142,6 +142,18 @@
     },
     {
       "id": "omnivoice",
+      "piattaforme": ["win", "mac"],
+      "mac": {
+        "impostazioni": {
+          "ambiente": "<M>/ambienti/omnivoice/bin/python",
+          "nodo": "<M>/librerie/omnivoice",
+          "modelli": "<M>/modelli/omnivoice"
+        },
+        "requisiti": {
+          "it": "Mac con chip Apple (M1 o più nuovo) e almeno 16 GB di memoria (sul Mac i pesi si caricano in fp32, circa 6,5 GB). Usa la scheda video del chip (MPS). ~3,3 GB di modelli sul disco, più l'ambiente con PyTorch.",
+          "en": "Mac with Apple chip (M1 or newer) and at least 16 GB of memory (on the Mac the weights load in fp32, about 6.5 GB). Uses the chip's graphics (MPS). ~3.3 GB of models on disk, plus the environment with PyTorch."
+        }
+      },
       "nome": "OmniVoice",
       "consigliato": false,
       "tipo": "python",
@@ -239,6 +251,18 @@
     },
     {
       "id": "reverb",
+      "piattaforme": ["win", "mac"],
+      "mac": {
+        "impostazioni": {
+          "ambiente": "<M>/ambienti/reverb/bin/python",
+          "modello": "<M>/modelli/reverb/Reverb-TTS",
+          "codec": "<M>/modelli/reverb/higgs-audio-v2-tokenizer"
+        },
+        "requisiti": {
+          "it": "Mac con chip Apple (M1 o più nuovo) e almeno 8 GB di memoria. Usa la scheda video del chip (MPS). 1,1 GB di modelli sul disco, più l'ambiente Python con PyTorch.",
+          "en": "Mac with Apple chip (M1 or newer) and at least 8 GB of memory. Uses the chip's graphics (MPS). 1.1 GB of models on disk, plus the Python environment with PyTorch."
+        }
+      },
       "nome": "Reverb (Software Mansion)",
       "consigliato": false,
       "tipo": "python",
