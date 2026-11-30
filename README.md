@@ -26,6 +26,16 @@ Apple chip Macs only (M1, M2, M3, M4). Open the `.dmg` and drag Tures55 Voice to
 
 <sub>Tutte le versioni / All versions: [Releases](https://github.com/Tures55/tures55-voice-windows/releases) · Novità in arrivo / Coming next: [NOVITA_IN_ARRIVO.md](NOVITA_IN_ARRIVO.md)</sub>
 
+## 🎬 Video guida / Video guide
+
+[![Guarda la guida in video / Watch the video guide](https://img.youtube.com/vi/s2FTqN07yHs/maxresdefault.jpg)](https://youtu.be/s2FTqN07yHs)
+
+**[▶️ Italiano](https://youtu.be/s2FTqN07yHs)** · **[▶️ English](https://youtu.be/Y8jzV_W330g)** · [Español](https://youtu.be/DV9BYiMNJAo) · [Français](https://youtu.be/ICYUCa6As_8) · [Deutsch](https://youtu.be/--x-l6GH6To) · [Português](https://youtu.be/I7Hc1YSOu4k)
+
+Dall'installazione alla prima voce generata, in poco più di 4 minuti. / From installation to the first generated voice, in just over 4 minutes.
+
+🌐 **Sito / Website:** [tures55.github.io/voice](https://tures55.github.io/voice/) ([English](https://tures55.github.io/voice/en/))
+
 ### Cosa serve / What you need
 
 - Windows 10 o Windows 11 con una scheda video NVIDIA, oppure un Mac con chip Apple (M1 o più nuovo) con almeno 8 GB di memoria. / Windows 10 or 11 with an NVIDIA graphics card, or an Apple chip Mac (M1 or newer) with at least 8 GB of memory.
