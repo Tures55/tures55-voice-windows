@@ -19,7 +19,7 @@ Basta un clic sulla stella ⭐ in alto a destra di questa pagina: aiuta altre pe
 Il clic scarica subito `Tures55-Voice-Setup.exe`, sempre l'ultima versione: aprilo e segui i passi. Il programma installato poi si aggiorna da solo.
 One click downloads `Tures55-Voice-Setup.exe`, always the latest version: open it and follow the steps. The installed program then updates itself.
 
-### **[🍎 Scarica Tures55 Voice per Mac / Download for Mac](https://github.com/Tures55/tures55-voice-windows/releases/latest/download/Tures55-Voice-Mac.dmg)**
+### **[🍎 Scarica Tures55 Voice per Mac / Download for Mac](https://github.com/Tures55/tures55-voice-windows/releases/download/v0.3.0/Tures55-Voice-Mac.dmg)**
 
 Solo Mac con chip Apple (M1, M2, M3, M4). Apri il `.dmg` e trascina Tures55 Voice in Applicazioni. Il programma non ha la firma a pagamento di Apple: **la prima volta** fai clic col tasto destro su Tures55 Voice → **Apri** → **Apri**. Sul Mac per ora ci sono i motori Reverb e OmniVoice, sulla scheda video del chip; l'aggiornamento non è automatico: il programma avvisa e apre la pagina della nuova versione.
 Apple chip Macs only (M1, M2, M3, M4). Open the `.dmg` and drag Tures55 Voice to Applications. The program is not signed with a paid Apple certificate: **the first time** right-click Tures55 Voice → **Open** → **Open**. On the Mac the Reverb and OmniVoice engines are available for now, on the chip's graphics; updates are not automatic: the program tells you and opens the new version's page.
