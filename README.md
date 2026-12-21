@@ -54,6 +54,7 @@ Tures55 Voice scarica e accende da solo i motori di sintesi vocale che scegli e 
 - **Velocità e formanti** sulla voce di riferimento e sulla voce generata, con anteprima e preset.
 - **Musica** (dalla 0.4.0): canzoni con ACE Music e YuE2-RS, anche a tratti (ogni parte è un blocco e si rifà da sola), nodo Piano Roll per lo spartito e nodo **Effetti** (sussurro, riverbero con stanze vere, eco, mastering).
 - **Doppiaggio con REAPER** (dalla 0.4.0): «Apri in REAPER» porta video, voce e sottotitoli; ogni frase si rifà direttamente da REAPER, anche un pezzo solo, e la voce nuova torna da sola al suo posto. Dal nodo video si esporta l'mp4 finito.
+- **REAPER già pronto per il doppiaggio**: le [Personalizzazioni REAPER](https://github.com/Tures55/tures55-reaper-personalizzazioni) mettono con un doppio clic griglie di pulsanti, strumenti per le pause del parlato, tema, estensioni e il pulsante T55 V con i tasti di Voice.
 - Il programma **non parte con Windows** e alla chiusura libera la scheda video.
 - Anche **per Mac** con chip Apple (M1-M4), con i motori Reverb e OmniVoice.
 - Interfaccia in italiano e inglese; menu Aiuto con «Segnala un problema» e gli aggiornamenti.
@@ -75,6 +76,7 @@ Tures55 Voice downloads and starts the text-to-speech engines you choose and let
 - **Speed and formants** on the reference voice and on the generated voice, with preview and presets.
 - **Music** (since 0.4.0): songs with ACE Music and YuE2-RS, also part by part (each part is a block and can be redone on its own), a Piano Roll node for the score and an **Effects** node (whisper, reverb with real rooms, echo, mastering).
 - **Dubbing with REAPER** (since 0.4.0): "Open in REAPER" brings video, voice and subtitles; each sentence can be redone straight from REAPER, even a single piece, and the new voice goes back into place by itself. The video node exports the finished mp4.
+- **REAPER ready for dubbing**: the [REAPER Customisations](https://github.com/Tures55/tures55-reaper-personalizzazioni) add, with a double click, button grids, speech-pause tools, theme, extensions and the T55 V button with Voice's shortcuts.
 - The program **does not start with Windows** and frees the graphics card when it closes.
 - Also **for Mac** with Apple chip (M1-M4), with the Reverb and OmniVoice engines.
 - Italian and English interface; Help menu with "Report a problem" and the updates.
