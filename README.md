@@ -54,6 +54,9 @@ Tures55 Voice scarica e accende da solo i motori di sintesi vocale che scegli e 
 - **Velocità e formanti** sulla voce di riferimento e sulla voce generata, con anteprima e preset.
 - **Musica** (dalla 0.4.0): canzoni con ACE Music e YuE2-RS, anche a tratti (ogni parte è un blocco e si rifà da sola), nodo Piano Roll per lo spartito e nodo **Effetti** (sussurro, riverbero con stanze vere, eco, mastering).
 - **Doppiaggio con REAPER** (dalla 0.4.0): «Apri in REAPER» porta video, voce e sottotitoli; ogni frase si rifà direttamente da REAPER, anche un pezzo solo, e la voce nuova torna da sola al suo posto. Dal nodo video si esporta l'mp4 finito.
+- **Contatore delle frasi** (dalla 0.4.1): a ogni passaggio verso REAPER e DaVinci Resolve il programma controlla che ogni frase sia arrivata e si senta; se ne manca una dice numero, minuto e testo.
+- **Tagli 10A / 10B** (dalla 0.5.0): tagli una frase in REAPER e sposti il secondo pezzo; Voice, il video e DaVinci Resolve tengono lo stesso spazio, e si può rifare solo la voce di 10B.
+- **REAPER e DaVinci Resolve con qualsiasi voce** (dalla 0.5.0), anche senza video: testi, pause e voci corrette in REAPER tornano nel progetto, come i sottotitoli corretti in Resolve.
 - **REAPER già pronto per il doppiaggio**: le [Personalizzazioni REAPER](https://github.com/Tures55/tures55-reaper-personalizzazioni) mettono con un doppio clic griglie di pulsanti, strumenti per le pause del parlato, tema, estensioni e il pulsante T55 V con i tasti di Voice.
 - Il programma **non parte con Windows** e alla chiusura libera la scheda video.
 - Anche **per Mac** con chip Apple (M1-M4), con i motori Reverb e OmniVoice.
@@ -76,6 +79,9 @@ Tures55 Voice downloads and starts the text-to-speech engines you choose and let
 - **Speed and formants** on the reference voice and on the generated voice, with preview and presets.
 - **Music** (since 0.4.0): songs with ACE Music and YuE2-RS, also part by part (each part is a block and can be redone on its own), a Piano Roll node for the score and an **Effects** node (whisper, reverb with real rooms, echo, mastering).
 - **Dubbing with REAPER** (since 0.4.0): "Open in REAPER" brings video, voice and subtitles; each sentence can be redone straight from REAPER, even a single piece, and the new voice goes back into place by itself. The video node exports the finished mp4.
+- **Sentence counter** (since 0.4.1): at every step to REAPER and DaVinci Resolve the program checks that each sentence arrived and can be heard; if one is missing it tells you its number, minute and text.
+- **10A / 10B cuts** (since 0.5.0): cut a sentence in REAPER and move the second piece; Voice, the video and DaVinci Resolve keep the same gap, and you can redo only 10B's voice.
+- **REAPER and DaVinci Resolve with any voice project** (since 0.5.0), even without a video: texts, pauses and voices corrected in REAPER return to the project, and so do subtitles corrected in Resolve.
 - **REAPER ready for dubbing**: the [REAPER Customisations](https://github.com/Tures55/tures55-reaper-personalizzazioni) add, with a double click, button grids, speech-pause tools, theme, extensions and the T55 V button with Voice's shortcuts.
 - The program **does not start with Windows** and frees the graphics card when it closes.
 - Also **for Mac** with Apple chip (M1-M4), with the Reverb and OmniVoice engines.
