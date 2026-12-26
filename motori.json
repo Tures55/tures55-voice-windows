@@ -1,6 +1,6 @@
 {
   "versione": "1",
-  "aggiornato": "2026-11-26",
+  "aggiornato": "2026-12-26",
   "nota": "Elenco dei motori di Tures55 Voice (piano 8). Questo file viene dal deposito pubblico (https://raw.githubusercontent.com/Tures55/tures55-voice-windows/main/motori.json), o da TURES55_VOICE_MOTORI_URL per le prove, e da una copia dentro il pacchetto se manca la rete. Un motore nuovo arriva senza rifare il programma: basta aggiungere una voce qui. Ogni percorso dentro la cartella dei motori usa <M> come segnaposto; le chiavi di «impostazioni» vanno scritte in userData\\impostazioni.json sotto l'id del motore.",
   "motori": [
     {
@@ -585,6 +585,131 @@
         "model_specs": "<M>/programmi/zonos3/model_specs",
         "modelli": "<M>/modelli/zonos3",
         "porta": 8218
+      }
+    }
+  ],
+  "motori_nuovi": [
+    {
+      "id": "neutts",
+      "app_minima": "0.5.1",
+      "piattaforme": [
+        "win",
+        "mac"
+      ],
+      "mac": {
+        "impostazioni": {
+          "ambiente": "<M>/ambienti/neutts/bin/python",
+          "modello": "<M>/modelli/neutts/neutts-mini-1"
+        },
+        "requisiti": {
+          "it": "Mac con chip Apple (M1 o più nuovo). Usa solo il processore.",
+          "en": "Mac with Apple chip (M1 or newer). It uses the processor only."
+        }
+      },
+      "nome": "NeuTTS Mini (Neuphonic)",
+      "consigliato": false,
+      "tipo": "python",
+      "versione": "1",
+      "descrizione": {
+        "it": "NeuTTS Mini 1 di Neuphonic: il motore più leggero. Funziona senza scheda video, solo col processore, ed è molto più veloce del parlato. Copia la voce di riferimento (5-8 secondi) oppure usa una delle 20 voci pronte, due italiane. Adatto a narrazioni tranquille: domande ed esclamazioni suonano quasi come frasi normali.",
+        "en": "NeuTTS Mini 1 by Neuphonic: the lightest engine. It needs no graphics card, only the processor, and is much faster than speech. It clones the reference voice (5-8 seconds) or uses one of 20 ready-made voices, two of them Italian. Good for calm narration: questions and exclamations sound almost like plain sentences."
+      },
+      "licenza": {
+        "nome": "NeuTTS Open License 1.1 (codificatore della voce: Apache-2.0)",
+        "url": "https://github.com/neuphonic/neutts/blob/main/LICENSE",
+        "commerciale": true,
+        "limiti": true,
+        "testo_breve": {
+          "it": "Uso libero. L'uso commerciale del modello e degli audio generati è permesso solo se i tuoi ricavi annui (o quelli della tua azienda) sono sotto 1 milione di dollari; da lì in su serve una licenza a pagamento di Neuphonic (neuphonic.com). Il testo completo della licenza e gli avvisi di terze parti si scaricano insieme al modello. Il codificatore della voce viene da Qwen3-TTS (Apache-2.0); le voci pronte vengono da FLEURS di Google (CC BY 4.0) e da Mozilla Common Voice (CC0). I file del modello arrivano da una copia identica all'originale di Neuphonic (huggingface.co/neuphonic/neutts-mini-1), ridistribuita come permette il punto 4 della licenza. Tures55 Voice non è legato a Neuphonic.",
+          "en": "Free to use. Commercial use of the model and of the generated audio is allowed only if your annual revenue (or your company's) is under US$1 million; from there on you need a paid licence from Neuphonic (neuphonic.com). The full licence text and the third-party notices are downloaded with the model. The voice encoder comes from Qwen3-TTS (Apache-2.0); the ready-made voices come from Google's FLEURS (CC BY 4.0) and Mozilla Common Voice (CC0). The model files come from an unmodified copy of Neuphonic's original (huggingface.co/neuphonic/neutts-mini-1), redistributed as section 4 of the licence allows. Tures55 Voice is not affiliated with Neuphonic."
+        }
+      },
+      "dimensione_gb": 0.3,
+      "vram_gb": 0,
+      "requisiti": {
+        "it": "Nessuna scheda video: usa solo il processore. Circa 130 MB di modello, più un piccolo ambiente Python senza PyTorch.",
+        "en": "No graphics card: it uses the processor only. About 130 MB of model files, plus a small Python environment without PyTorch."
+      },
+      "ambiente": {
+        "python": "3.13",
+        "solo_pip": true,
+        "gb": 0.3,
+        "in": "<M>/ambienti/neutts",
+        "pip": [
+          "anyio==4.16.0",
+          "cffi==2.1.1",
+          "click==8.5.1",
+          "colorama==0.4.6",
+          "filelock==4.7.0",
+          "fsspec==2026.9.0",
+          "h11==0.16.0",
+          "hf-xet==1.8.2",
+          "httpcore2==2.18.2",
+          "httpx2==2.18.2",
+          "huggingface-hub==2.8.0",
+          "idna==3.22",
+          "neutts==2.0.1",
+          "numpy==2.2.6",
+          "packaging==26.4",
+          "pycparser==3.12",
+          "pyyaml==6.0.5",
+          "scipy==1.17.1",
+          "soundfile==0.13.1",
+          "tqdm==4.70.2",
+          "truststore==0.10.5",
+          "typing-extensions==4.16.0"
+        ],
+        "nota_versioni": "Elenco completo e bloccato (uv pip compile, Python 3.13, Windows e Mac). numpy, soundfile e scipy sono quelli di requisiti\\base.txt. librosa non serve: la usano solo i modelli NeuTTS più vecchi."
+      },
+      "modelli": {
+        "deposito": "neuphonic/neutts-mini-1",
+        "indirizzo": "https://huggingface.co/neuphonic/neutts-mini-1",
+        "revisione": "0d00c58515ae2063ef41a9781a64005a0bab6ed0",
+        "in": "<M>/modelli/neutts/neutts-mini-1",
+        "pezzi": [
+          {
+            "nome": "neutts-backbone-q8_0.gguf",
+            "dimensione": 54083840,
+            "sha256": "03385d49ed39ff33cb560cb996b4d687c2bd504d9f9cc4bc1e829ee6deb7c119",
+            "indirizzo": "https://github.com/Tures55/tures55-voice-windows/releases/download/neutts-mini-1/neutts-backbone-q8_0.gguf"
+          },
+          {
+            "nome": "neutts-decoder-q8_0.gguf",
+            "dimensione": 24452704,
+            "sha256": "3d08dd4dc9ba827b15aa14dc6e3f84bf5fee78d72f4e70ceb204090025bdc72d",
+            "indirizzo": "https://github.com/Tures55/tures55-voice-windows/releases/download/neutts-mini-1/neutts-decoder-q8_0.gguf"
+          },
+          {
+            "nome": "neutts-voice-encoder-q8_0.gguf",
+            "dimensione": 49207712,
+            "sha256": "716fae94ff76eabd4dca162e6b07f37f4c8b020478bf67ee84dc0b7f9a7a4f08",
+            "indirizzo": "https://github.com/Tures55/tures55-voice-windows/releases/download/neutts-mini-1/neutts-voice-encoder-q8_0.gguf"
+          },
+          {
+            "nome": "LICENSE_neutts.txt",
+            "dimensione": 11078,
+            "sha256": "bd94b97b12bd2f5f70a2d54b51e74a4a9cc057f18684f51492b51f2a8fef2fe9",
+            "indirizzo": "https://github.com/Tures55/tures55-voice-windows/releases/download/neutts-mini-1/LICENSE_neutts.txt"
+          },
+          {
+            "nome": "THIRD_PARTY_NOTICES_neutts.md",
+            "dimensione": 2407,
+            "sha256": "2de9fcd01bab616fcd49dd545659d0e69a95f0823d5e7b6d6376a074983fc32c",
+            "indirizzo": "https://github.com/Tures55/tures55-voice-windows/releases/download/neutts-mini-1/THIRD_PARTY_NOTICES_neutts.md"
+          },
+          {
+            "nome": "Apache-2.0.txt",
+            "dimensione": 11358,
+            "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+            "indirizzo": "https://github.com/Tures55/tures55-voice-windows/releases/download/neutts-mini-1/Apache-2.0.txt"
+          }
+        ],
+        "perche_copia": "Su Hugging Face il deposito chiede l'accesso di ogni persona. La licenza 1.1, punto 4, permette di ridistribuire i file con la licenza allegata: gli sha256 sono quelli dell'originale (SHA256SUMS e oid LFS alla stessa revisione).",
+        "non_messi": "japanese/ (dizionario del giapponese, 107 MB: l'adattatore non lo offre) e *.mlmodelc (Neural Engine dei Mac, spento nell'adattatore)."
+      },
+      "impostazioni": {
+        "ambiente": "<M>/ambienti/neutts/Scripts/python.exe",
+        "modello": "<M>/modelli/neutts/neutts-mini-1"
       }
     }
   ]
