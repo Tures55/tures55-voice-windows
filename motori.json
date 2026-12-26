@@ -711,6 +711,71 @@
         "ambiente": "<M>/ambienti/neutts/Scripts/python.exe",
         "modello": "<M>/modelli/neutts/neutts-mini-1"
       }
+    },
+    {
+      "id": "openreel",
+      "app_minima": "0.6.0",
+      "piattaforme": [
+        "win"
+      ],
+      "nome": "OpenReel (montaggio video)",
+      "consigliato": false,
+      "tipo": "programma",
+      "versione": "1",
+      "descrizione": {
+        "it": "Non è un motore vocale: è un programma gratuito per montare i video, fatto da Augustus Otu. Questa è una versione modificata per Tures55 Voice: il doppiaggio o la voce del progetto si apre là, una frase per pezzo col suo testo, e quello che correggi torna qui. Serve per il pulsante «Apri in OpenReel».",
+        "en": "Not a voice engine: it is a free video editor made by Augustus Otu. This is a version modified for Tures55 Voice: the dub or the project voice opens there, one clip per sentence with its text, and what you correct comes back here. It is needed by the “Apri in OpenReel” button."
+      },
+      "licenza": {
+        "nome": "MIT (OpenReel) + GPL 3 (FFmpeg, per esportare)",
+        "url": "https://github.com/Augani/openreel-video/blob/main/LICENSE",
+        "commerciale": true,
+        "limiti": false,
+        "testo_breve": {
+          "it": "Uso libero, anche commerciale. OpenReel è di Augustus Otu e dei suoi collaboratori (licenza MIT); la versione modificata non è fatta né controllata da loro: per i problemi scrivi a Tures55 Voice. FFmpeg, che serve per esportare i video, è un programma a parte con licenza GPL 3 e si scarica dal suo distributore (github.com/eugeneware/ffmpeg-static). Tutte le licenze e i crediti sono nella cartella del programma, in LICENZE-E-CREDITI.txt.",
+          "en": "Free to use, including commercially. OpenReel is by Augustus Otu and contributors (MIT licence); this modified version is neither made nor checked by them: for problems write to Tures55 Voice. FFmpeg, needed to export videos, is a separate program under the GPL 3 and is downloaded from its distributor (github.com/eugeneware/ffmpeg-static). All licences and credits are in the program folder, in LICENZE-E-CREDITI.txt."
+        }
+      },
+      "dimensione_gb": 0.3,
+      "vram_gb": 0,
+      "requisiti": {
+        "it": "Windows a 64 bit. Usa la scheda video se c'è, ma non è obbligatoria. Occupa circa 550 MB sul disco.",
+        "en": "64-bit Windows. It uses the graphics card if there is one, but does not require it. About 550 MB on disk."
+      },
+      "programma": {
+        "nome": "OpenReel 2.0.3, versione Tures55 1",
+        "deposito": "https://github.com/Augani/openreel-video",
+        "release": "openreel-1",
+        "exe": "OpenReel.exe",
+        "spazio": 445248894,
+        "nota": "Prima lo zip, poi ffmpeg.exe: scompattando si sostituisce tutta la cartella «resources». Il nucleo considera buono il programma solo se c'è anche ffmpeg.exe (openreel.py, _intero).",
+        "servono": [
+          "<M>/programmi/openreel/OpenReel.exe",
+          "<M>/programmi/openreel/resources/tures55.json",
+          "<M>/programmi/openreel/resources/bin/win32-x64/ffmpeg.exe"
+        ],
+        "pezzi": [
+          {
+            "nome": "OpenReel-Tures55-1-win-x64.zip",
+            "indirizzo": "https://github.com/Tures55/tures55-voice-windows/releases/download/openreel-1/OpenReel-Tures55-1-win-x64.zip",
+            "sha256": "5835a60c31d472e32898845fcbe982abb344ecd86353aa95a046b28b3e008d22",
+            "dimensione": 187134784,
+            "estrae": true,
+            "in": "<M>/programmi/openreel"
+          },
+          {
+            "nome": "ffmpeg.exe",
+            "indirizzo": "https://github.com/eugeneware/ffmpeg-static/releases/download/b6.1.1/ffmpeg-win32-x64",
+            "revisione": "b6.1.1",
+            "sha256": "04e1307997530f9cf2fe35cba2ca7e8875ca91da02f89d6c7243df819c94ad00",
+            "dimensione": 82797568,
+            "in": "<M>/programmi/openreel/resources/bin/win32-x64"
+          }
+        ]
+      },
+      "impostazioni": {
+        "programma": "<M>/programmi/openreel/OpenReel.exe"
+      }
     }
   ]
 }
