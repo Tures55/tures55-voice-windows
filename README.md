@@ -53,7 +53,9 @@ Tures55 Voice scarica e accende da solo i motori di sintesi vocale che scegli e 
 - **Audio generati**: forma d'onda vera, ascolto da un punto, ritagli, voce e strumentale separati, esportazione in FLAC, WAV e MP3.
 - **Velocità e formanti** sulla voce di riferimento e sulla voce generata, con anteprima e preset.
 - **Musica** (dalla 0.4.0): canzoni con ACE Music e YuE2-RS, anche a tratti (ogni parte è un blocco e si rifà da sola), nodo Piano Roll per lo spartito e nodo **Effetti** (sussurro, riverbero con stanze vere, eco, mastering).
+- **Monta il video in OpenReel** (dalla 0.6.0, solo Windows): «Apri in OpenReel» porta la voce in un programma gratuito per montare i video, una frase per pezzo col suo testo. Correggi il testo o rifai una frase là, e la correzione torna in Voice; poi esporti il video coi sottotitoli. Si scarica da solo la prima volta (circa 300 MB).
 - **Doppiaggio con REAPER** (dalla 0.4.0): «Apri in REAPER» porta video, voce e sottotitoli; ogni frase si rifà direttamente da REAPER, anche un pezzo solo, e la voce nuova torna da sola al suo posto. Dal nodo video si esporta l'mp4 finito.
+  > ⚠️ **Il doppiaggio dei video non funziona ancora su un PC nuovo**, né con REAPER né con OpenReel: servono componenti che l'installatore non scarica ancora (modello Whisper grande, libreria `transformers`, separatore della voce). La sola voce, senza video da doppiare, funziona per intero.
 - **Contatore delle frasi** (dalla 0.4.1): a ogni passaggio verso REAPER e DaVinci Resolve il programma controlla che ogni frase sia arrivata e si senta; se ne manca una dice numero, minuto e testo.
 - **Tagli 10A / 10B** (dalla 0.5.0): tagli una frase in REAPER e sposti il secondo pezzo; Voice, il video e DaVinci Resolve tengono lo stesso spazio, e si può rifare solo la voce di 10B.
 - **REAPER e DaVinci Resolve con qualsiasi voce** (dalla 0.5.0), anche senza video: testi, pause e voci corrette in REAPER tornano nel progetto, come i sottotitoli corretti in Resolve.
@@ -63,6 +65,10 @@ Tures55 Voice scarica e accende da solo i motori di sintesi vocale che scegli e 
 - Il programma **non parte con Windows** e alla chiusura libera la scheda video.
 - Anche **per Mac** con chip Apple (M1-M4), con i motori Reverb, OmniVoice e NeuTTS Mini.
 - Interfaccia in italiano e inglese; menu Aiuto con «Segnala un problema» e gli aggiornamenti.
+
+![La voce in OpenReel, una frase per pezzo / The voice in OpenReel, one clip per sentence](presentazione/0.6.0/sola_voce.jpg)
+
+OpenReel Video è di [Augustus Otu](https://github.com/Augani/openreel-video) e dei suoi collaboratori (licenza MIT). Quella che si scarica da qui è una versione modificata per Tures55 Voice, non fatta né controllata da loro: per i problemi scrivi [qui](https://github.com/Tures55/tures55-voice-windows/issues).
 
 ### Licenza
 Gratuita per uso personale. Puoi condividere l'installatore originale, gratis e senza modificarlo, indicando questa pagina ufficiale: https://github.com/Tures55/tures55-voice-windows
@@ -80,7 +86,9 @@ Tures55 Voice downloads and starts the text-to-speech engines you choose and let
 - **Generated audio**: real waveform, listen from any point, trimming, voice and instrumental separated, export to FLAC, WAV and MP3.
 - **Speed and formants** on the reference voice and on the generated voice, with preview and presets.
 - **Music** (since 0.4.0): songs with ACE Music and YuE2-RS, also part by part (each part is a block and can be redone on its own), a Piano Roll node for the score and an **Effects** node (whisper, reverb with real rooms, echo, mastering).
+- **Edit the video in OpenReel** (since 0.6.0, Windows only): "Apri in OpenReel" (Open in OpenReel) brings the voice into a free video editor, one clip per sentence with its text. Correct the text or redo a sentence there, and the correction goes back to Voice; then export the video with subtitles. It downloads by itself the first time (about 300 MB).
 - **Dubbing with REAPER** (since 0.4.0): "Open in REAPER" brings video, voice and subtitles; each sentence can be redone straight from REAPER, even a single piece, and the new voice goes back into place by itself. The video node exports the finished mp4.
+  > ⚠️ **Video dubbing does not work yet on a new PC**, with REAPER or with OpenReel: it needs components the installer does not download yet (large Whisper model, `transformers` library, voice separator). Voice only, without a video to dub, works completely.
 - **Sentence counter** (since 0.4.1): at every step to REAPER and DaVinci Resolve the program checks that each sentence arrived and can be heard; if one is missing it tells you its number, minute and text.
 - **10A / 10B cuts** (since 0.5.0): cut a sentence in REAPER and move the second piece; Voice, the video and DaVinci Resolve keep the same gap, and you can redo only 10B's voice.
 - **REAPER and DaVinci Resolve with any voice project** (since 0.5.0), even without a video: texts, pauses and voices corrected in REAPER return to the project, and so do subtitles corrected in Resolve.
@@ -90,6 +98,8 @@ Tures55 Voice downloads and starts the text-to-speech engines you choose and let
 - The program **does not start with Windows** and frees the graphics card when it closes.
 - Also **for Mac** with Apple chip (M1-M4), with the Reverb, OmniVoice and NeuTTS Mini engines.
 - Italian and English interface; Help menu with "Report a problem" and the updates.
+
+OpenReel Video is by [Augustus Otu](https://github.com/Augani/openreel-video) and contributors (MIT licence). The one downloaded from here is a version modified for Tures55 Voice, neither made nor checked by them: please report problems [here](https://github.com/Tures55/tures55-voice-windows/issues).
 
 ### License
 Free for personal use. You may share the original installer, free of charge and unmodified, linking to this official page: https://github.com/Tures55/tures55-voice-windows
