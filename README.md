@@ -1,7 +1,7 @@
 # Tures55 Voice for Windows — several text-to-speech engines in one interface
 
-**Più motori di sintesi vocale (CosyVoice, Drama 3, OmniVoice, VoxCPM2, Higgs, Qwen3…) in una sola interfaccia, senza modificare i motori.**
-**Several text-to-speech engines (CosyVoice, Drama 3, OmniVoice, VoxCPM2, Higgs, Qwen3…) in one interface, without changing the engines.**
+**Più motori di sintesi vocale (CosyVoice, Drama 3, OmniVoice, VoxCPM2, Higgs, Qwen3, NeuTTS Mini…) in una sola interfaccia, senza modificare i motori.**
+**Several text-to-speech engines (CosyVoice, Drama 3, OmniVoice, VoxCPM2, Higgs, Qwen3, NeuTTS Mini…) in one interface, without changing the engines.**
 
 Il programma installato si chiama **Tures55 Voice**. È gratuito; il codice sorgente completo lo riceve chi fa una donazione, per uso personale.
 The installed program is called **Tures55 Voice**. It is free; donors receive the complete source code, for personal use.
@@ -21,8 +21,8 @@ One click downloads `Tures55-Voice-Setup.exe`, always the latest version: open i
 
 ### **[🍎 Scarica Tures55 Voice per Mac / Download for Mac](https://github.com/Tures55/tures55-voice-windows/releases/latest/download/Tures55-Voice-Mac.dmg)**
 
-Solo Mac con chip Apple (M1, M2, M3, M4). Apri il `.dmg` e trascina Tures55 Voice in Applicazioni. Il programma non ha la firma a pagamento di Apple: **la prima volta** fai clic col tasto destro su Tures55 Voice → **Apri** → **Apri**. Sul Mac per ora ci sono i motori Reverb e OmniVoice, sulla scheda video del chip; l'aggiornamento non è automatico: il programma avvisa e apre la pagina della nuova versione.
-Apple chip Macs only (M1, M2, M3, M4). Open the `.dmg` and drag Tures55 Voice to Applications. The program is not signed with a paid Apple certificate: **the first time** right-click Tures55 Voice → **Open** → **Open**. On the Mac the Reverb and OmniVoice engines are available for now, on the chip's graphics; updates are not automatic: the program tells you and opens the new version's page.
+Solo Mac con chip Apple (M1, M2, M3, M4). Apri il `.dmg` e trascina Tures55 Voice in Applicazioni. Il programma non ha la firma a pagamento di Apple: **la prima volta** fai clic col tasto destro su Tures55 Voice → **Apri** → **Apri**. Sul Mac per ora ci sono i motori Reverb e OmniVoice, sulla scheda video del chip, e NeuTTS Mini, sul processore; l'aggiornamento non è automatico: il programma avvisa e apre la pagina della nuova versione.
+Apple chip Macs only (M1, M2, M3, M4). Open the `.dmg` and drag Tures55 Voice to Applications. The program is not signed with a paid Apple certificate: **the first time** right-click Tures55 Voice → **Open** → **Open**. On the Mac the Reverb and OmniVoice engines, on the chip's graphics, and NeuTTS Mini, on the processor, are available for now; updates are not automatic: the program tells you and opens the new version's page.
 
 <sub>Tutte le versioni / All versions: [Releases](https://github.com/Tures55/tures55-voice-windows/releases) · Novità in arrivo / Coming next: [NOVITA_IN_ARRIVO.md](NOVITA_IN_ARRIVO.md)</sub>
 
@@ -38,7 +38,7 @@ Dall'installazione alla prima voce generata, in poco più di 4 minuti. / From in
 
 ### Cosa serve / What you need
 
-- Windows 10 o Windows 11 con una scheda video NVIDIA, oppure un Mac con chip Apple (M1 o più nuovo) con almeno 8 GB di memoria. / Windows 10 or 11 with an NVIDIA graphics card, or an Apple chip Mac (M1 or newer) with at least 8 GB of memory.
+- Windows 10 o Windows 11 con una scheda video NVIDIA, oppure un Mac con chip Apple (M1 o più nuovo) con almeno 8 GB di memoria. Il motore NeuTTS Mini non usa la scheda video: lavora col solo processore. / Windows 10 or 11 with an NVIDIA graphics card, or an Apple chip Mac (M1 or newer) with at least 8 GB of memory. The NeuTTS Mini engine does not use the graphics card: it runs on the processor only.
 - Lo spazio su disco per i motori di sintesi vocale (occupano parecchi gigabyte). / Disk space for the speech engines (several gigabytes).
 - Una connessione a internet al primo avvio: il programma scarica da solo Python e i motori che scegli, nella cartella che scegli tu (anche su un altro disco). / An internet connection on first start: the program downloads Python and the engines you choose by itself, into the folder you choose (even on another drive).
 
@@ -57,9 +57,10 @@ Tures55 Voice scarica e accende da solo i motori di sintesi vocale che scegli e 
 - **Contatore delle frasi** (dalla 0.4.1): a ogni passaggio verso REAPER e DaVinci Resolve il programma controlla che ogni frase sia arrivata e si senta; se ne manca una dice numero, minuto e testo.
 - **Tagli 10A / 10B** (dalla 0.5.0): tagli una frase in REAPER e sposti il secondo pezzo; Voice, il video e DaVinci Resolve tengono lo stesso spazio, e si può rifare solo la voce di 10B.
 - **REAPER e DaVinci Resolve con qualsiasi voce** (dalla 0.5.0), anche senza video: testi, pause e voci corrette in REAPER tornano nel progetto, come i sottotitoli corretti in Resolve.
+- **NeuTTS Mini** (dalla 0.5.1): il motore più leggero, circa 0,3 GB da scaricare, senza scheda video. Copia una voce di riferimento o usa una delle 20 voci pronte, due italiane.
 - **REAPER già pronto per il doppiaggio**: le [Personalizzazioni REAPER](https://github.com/Tures55/tures55-reaper-personalizzazioni) mettono con un doppio clic griglie di pulsanti, strumenti per le pause del parlato, tema, estensioni e il pulsante T55 V con i tasti di Voice.
 - Il programma **non parte con Windows** e alla chiusura libera la scheda video.
-- Anche **per Mac** con chip Apple (M1-M4), con i motori Reverb e OmniVoice.
+- Anche **per Mac** con chip Apple (M1-M4), con i motori Reverb, OmniVoice e NeuTTS Mini.
 - Interfaccia in italiano e inglese; menu Aiuto con «Segnala un problema» e gli aggiornamenti.
 
 ### Licenza
@@ -82,9 +83,10 @@ Tures55 Voice downloads and starts the text-to-speech engines you choose and let
 - **Sentence counter** (since 0.4.1): at every step to REAPER and DaVinci Resolve the program checks that each sentence arrived and can be heard; if one is missing it tells you its number, minute and text.
 - **10A / 10B cuts** (since 0.5.0): cut a sentence in REAPER and move the second piece; Voice, the video and DaVinci Resolve keep the same gap, and you can redo only 10B's voice.
 - **REAPER and DaVinci Resolve with any voice project** (since 0.5.0), even without a video: texts, pauses and voices corrected in REAPER return to the project, and so do subtitles corrected in Resolve.
+- **NeuTTS Mini** (since 0.5.1): the lightest engine, about 0.3 GB to download, no graphics card. It clones a reference voice or uses one of 20 ready-made voices, two of them Italian.
 - **REAPER ready for dubbing**: the [REAPER Customisations](https://github.com/Tures55/tures55-reaper-personalizzazioni) add, with a double click, button grids, speech-pause tools, theme, extensions and the T55 V button with Voice's shortcuts.
 - The program **does not start with Windows** and frees the graphics card when it closes.
-- Also **for Mac** with Apple chip (M1-M4), with the Reverb and OmniVoice engines.
+- Also **for Mac** with Apple chip (M1-M4), with the Reverb, OmniVoice and NeuTTS Mini engines.
 - Italian and English interface; Help menu with "Report a problem" and the updates.
 
 ### License
