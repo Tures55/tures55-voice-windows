@@ -721,7 +721,7 @@
       "nome": "OpenReel (montaggio video)",
       "consigliato": false,
       "tipo": "programma",
-      "versione": "1",
+      "versione": "2",
       "descrizione": {
         "it": "Non è un motore vocale: è un programma gratuito per montare i video, fatto da Augustus Otu. Questa è una versione modificata per Tures55 Voice: il doppiaggio o la voce del progetto si apre là, una frase per pezzo col suo testo, e quello che correggi torna qui. Serve per il pulsante «Apri in OpenReel».",
         "en": "Not a voice engine: it is a free video editor made by Augustus Otu. This is a version modified for Tures55 Voice: the dub or the project voice opens there, one clip per sentence with its text, and what you correct comes back here. It is needed by the “Apri in OpenReel” button."
@@ -743,11 +743,11 @@
         "en": "64-bit Windows. It uses the graphics card if there is one, but does not require it. About 550 MB on disk."
       },
       "programma": {
-        "nome": "OpenReel 2.0.3, versione Tures55 1",
+        "nome": "OpenReel 2.0.3, versione Tures55 2",
         "deposito": "https://github.com/Augani/openreel-video",
-        "release": "openreel-1",
+        "release": "openreel-2",
         "exe": "OpenReel.exe",
-        "spazio": 445248894,
+        "spazio": 445265342,
         "nota": "Prima lo zip, poi ffmpeg.exe: scompattando si sostituisce tutta la cartella «resources». Il nucleo considera buono il programma solo se c'è anche ffmpeg.exe (openreel.py, _intero).",
         "servono": [
           "<M>/programmi/openreel/OpenReel.exe",
@@ -756,10 +756,10 @@
         ],
         "pezzi": [
           {
-            "nome": "OpenReel-Tures55-1-win-x64.zip",
-            "indirizzo": "https://github.com/Tures55/tures55-voice-windows/releases/download/openreel-1/OpenReel-Tures55-1-win-x64.zip",
-            "sha256": "5835a60c31d472e32898845fcbe982abb344ecd86353aa95a046b28b3e008d22",
-            "dimensione": 187134784,
+            "nome": "OpenReel-Tures55-2-win-x64.zip",
+            "indirizzo": "https://github.com/Tures55/tures55-voice-windows/releases/download/openreel-2/OpenReel-Tures55-2-win-x64.zip",
+            "sha256": "e392289304902fc7ad8fd02db6302e6cc82776148e55466380b3d6bcb804dffe",
+            "dimensione": 187139374,
             "estrae": true,
             "in": "<M>/programmi/openreel"
           },
