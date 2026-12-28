@@ -70,6 +70,9 @@ Tures55 Voice scarica e accende da solo i motori di sintesi vocale che scegli e 
 
 OpenReel Video è di [Augustus Otu](https://github.com/Augani/openreel-video) e dei suoi collaboratori (licenza MIT). Quella che si scarica da qui è una versione modificata per Tures55 Voice, non fatta né controllata da loro: per i problemi scrivi [qui](https://github.com/Tures55/tures55-voice-windows/issues).
 
+### Conteggio anonimo dei computer
+Una volta al giorno il programma scarica un file di pochi byte da GitHub: serve solo a contare quanti computer lo usano. Non manda nomi, codici o contenuti. Come per ogni scaricamento, GitHub vede l'indirizzo Internet; noi vediamo solo il totale. Si spegne dal menu ☰ → Aiuto, togliendo la spunta a «Conteggio anonimo dei computer».
+
 ### Licenza
 Gratuita per uso personale. Puoi condividere l'installatore originale, gratis e senza modificarlo, indicando questa pagina ufficiale: https://github.com/Tures55/tures55-voice-windows
 
@@ -100,6 +103,9 @@ Tures55 Voice downloads and starts the text-to-speech engines you choose and let
 - Italian and English interface; Help menu with "Report a problem" and the updates.
 
 OpenReel Video is by [Augustus Otu](https://github.com/Augani/openreel-video) and contributors (MIT licence). The one downloaded from here is a version modified for Tures55 Voice, neither made nor checked by them: please report problems [here](https://github.com/Tures55/tures55-voice-windows/issues).
+
+### Anonymous computer count
+Once a day the program downloads a tiny file from GitHub, only to count how many computers use it. It sends no names, identifiers or content. As with any download, GitHub sees the Internet address; we only see the total. To turn it off, open menu ☰ → Help and untick "Anonymous computer count".
 
 ### License
 Free for personal use. You may share the original installer, free of charge and unmodified, linking to this official page: https://github.com/Tures55/tures55-voice-windows
